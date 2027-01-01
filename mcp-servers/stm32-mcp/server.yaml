@@ -1,0 +1,8 @@
+name: stm32-mcp
+repo: https://github.com/shieldyguy/stm32-mcp
+controls: STM32 boards
+domain: embedded
+license: MIT
+summary: "Builds, flashes and debugs STM32 projects from an agent."
+checked: 2027-01-01
+evidence: untested

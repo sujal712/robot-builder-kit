@@ -1,0 +1,8 @@
+name: OpenSCAD MCP Server
+repo: https://github.com/jhacksman/OpenSCAD-MCP-Server
+controls: OpenSCAD
+domain: cad
+license: MIT
+summary: "Generates OpenSCAD models from a prompt and renders previews of them."
+checked: 2027-01-01
+evidence: untested

@@ -1,0 +1,8 @@
+name: KiCad MCP Pro
+repo: https://github.com/oaslananka/kicad-mcp-pro
+controls: KiCad
+domain: pcb
+license: AGPL-3.0
+summary: "KiCad schematic and PCB workflows for agents, including ERC and DRC runs and manufacturing checks."
+checked: 2027-01-01
+evidence: untested

@@ -1,0 +1,8 @@
+name: MoveIt MCP Server
+repo: https://github.com/gtoff/moveit-mcp-server
+controls: MoveIt 2
+domain: ros
+license: Apache-2.0
+summary: "Gives an agent access to MoveIt 2 motion planning for a robot arm."
+checked: 2027-01-01
+evidence: untested

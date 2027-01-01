@@ -1,0 +1,8 @@
+name: MuJoCo MCP Server
+repo: https://github.com/Rongxuan-Zhou/mujoco-mcp-server
+controls: MuJoCo
+domain: sim
+license: MIT
+summary: "Exposes MuJoCo simulation, rendering and analysis as tools for an agent."
+checked: 2027-01-01
+evidence: untested

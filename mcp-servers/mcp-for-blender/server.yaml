@@ -1,0 +1,8 @@
+name: MCP for Blender
+repo: https://github.com/ahujasid/mcp-for-blender
+controls: Blender
+domain: cad
+license: GPL-3.0
+summary: "Community plug-in for controlling Blender from a language model. Not an official Blender project."
+checked: 2027-01-01
+evidence: untested

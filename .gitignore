@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# Local launch notes and issue drafts, not part of the project
+_launch/

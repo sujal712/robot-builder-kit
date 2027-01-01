@@ -1,0 +1,8 @@
+name: Kiln
+repo: https://github.com/codeofaxel/Kiln
+controls: 3D printers
+domain: printing
+license: AGPL-3.0
+summary: "3D-printing server and skill: an agent can check a model and send it to a printer."
+checked: 2027-01-01
+evidence: untested

@@ -1,0 +1,23 @@
+name: Request an entry
+description: Ask for a skill, MCP server, airframe or recipe that is missing
+labels: [help wanted]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options: [Skill, MCP server, Airframe, Cookbook recipe]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing
+      description: Name the tool, autopilot or frame, and what the entry should cover.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links
+      description: Official docs or repositories the entry should be based on.

@@ -1,0 +1,32 @@
+name: Holybro X500 V2 (PX4 upstream defaults)
+firmware: PX4 main, commit 579a1e48
+frame:
+  type: Quadrotor X
+  kit: Holybro X500 V2
+source: upstream
+source_url: https://github.com/PX4/PX4-Autopilot/blob/579a1e48e9f135fdbdf84e422d85cf9345ce805b/ROMFS/px4fmu_common/init.d/airframes/4019_x500_v2
+evidence: upstream-default
+notes: >
+  Copied on 2027-01-01 from the PX4 airframe file 4019_x500_v2 (BSD-3-Clause, PX4 Development Team).
+  These are the values PX4 sets on top of its multicopter defaults when this airframe is selected.
+  Nobody in this project has flown them. They are here as the reference that tuned X500 V2 entries
+  can be compared against. CA_ROTOR positions use PX4's body frame: PX is forward, PY is right.
+params:
+  IMU_GYRO_CUTOFF: 30
+  MC_ROLLRATE_P: 0.14
+  MC_PITCHRATE_P: 0.14
+  MC_ROLLRATE_I: 0.3
+  MC_PITCHRATE_I: 0.3
+  MC_ROLLRATE_D: 0.004
+  MC_PITCHRATE_D: 0.004
+  CA_ROTOR_COUNT: 4
+  CA_ROTOR0_PX: 1
+  CA_ROTOR0_PY: 1
+  CA_ROTOR1_PX: -1
+  CA_ROTOR1_PY: -1
+  CA_ROTOR2_PX: 1
+  CA_ROTOR2_PY: -1
+  CA_ROTOR2_KM: -0.05
+  CA_ROTOR3_PX: -1
+  CA_ROTOR3_PY: 1
+  CA_ROTOR3_KM: -0.05

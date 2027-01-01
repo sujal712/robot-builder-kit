@@ -1,0 +1,8 @@
+name: embedded-debugger-mcp
+repo: https://github.com/Adancurusul/embedded-debugger-mcp
+controls: Debug probes (probe-rs, OpenOCD)
+domain: embedded
+license: MIT
+summary: "Embedded debugging for agents through probe-rs or OpenOCD, for ARM Cortex-M and other targets."
+checked: 2027-01-01
+evidence: untested

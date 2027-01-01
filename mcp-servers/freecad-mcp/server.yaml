@@ -1,0 +1,8 @@
+name: FreeCAD MCP
+repo: https://github.com/neka-nat/freecad-mcp
+controls: FreeCAD
+domain: cad
+license: MIT
+summary: "Connects an agent to FreeCAD. Read its README for what it can do."
+checked: 2027-01-01
+evidence: untested

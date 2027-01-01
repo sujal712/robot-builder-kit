@@ -1,0 +1,8 @@
+name: gazebo-mcp
+repo: https://github.com/kvgork/gazebo-mcp
+controls: Gazebo
+domain: sim
+license: MIT
+summary: "An MCP server for the Gazebo simulator. Read its README for what it can do."
+checked: 2027-01-01
+evidence: untested

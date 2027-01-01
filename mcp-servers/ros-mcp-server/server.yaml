@@ -1,0 +1,8 @@
+name: ROS MCP Server
+repo: https://github.com/robotmcp/ros-mcp-server
+controls: ROS 1 and ROS 2
+domain: ros
+license: Apache-2.0
+summary: "Connects AI models to robots through ROS. Read its README for what an agent can do."
+checked: 2027-01-01
+evidence: untested

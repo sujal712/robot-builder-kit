@@ -1,0 +1,8 @@
+name: Fusion 360 MCP Server
+repo: https://github.com/faust-machines/fusion360-mcp-server
+controls: Autodesk Fusion
+domain: cad
+license: MIT
+summary: "MCP server for Autodesk Fusion, for CAD automation from a coding agent."
+checked: 2027-01-01
+evidence: untested

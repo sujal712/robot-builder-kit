@@ -1,0 +1,8 @@
+name: tinymcp
+repo: https://github.com/golioth/tinymcp
+controls: Embedded devices
+domain: embedded
+license: Apache-2.0
+summary: "Lets a language model control embedded devices. Read its README for the setup it needs."
+checked: 2027-01-01
+evidence: untested

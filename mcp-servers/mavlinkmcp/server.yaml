@@ -1,0 +1,8 @@
+name: MAVLinkMCP
+repo: https://github.com/ion-g-ion/MAVLinkMCP
+controls: MAVLink vehicles (PX4, ArduPilot)
+domain: flight
+license: MIT
+summary: "Connects a language model to a drone over MAVLink. Use a simulator first."
+checked: 2027-01-01
+evidence: untested

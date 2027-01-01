@@ -1,0 +1,8 @@
+name: KiCAD MCP Server
+repo: https://github.com/mixelpixx/KiCAD-MCP-Server
+controls: KiCad
+domain: pcb
+license: MIT
+summary: "Lets a language model work with KiCad. Read its README for the list of tools."
+checked: 2027-01-01
+evidence: untested

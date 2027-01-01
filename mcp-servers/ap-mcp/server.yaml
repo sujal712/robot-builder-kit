@@ -1,0 +1,8 @@
+name: AP_MCP
+repo: https://github.com/rmackay9/AP_MCP
+controls: ArduPilot
+domain: flight
+license: GPL-3.0
+summary: "An ArduPilot MCP server. The repository gives little description; read its README before use."
+checked: 2027-01-01
+evidence: untested

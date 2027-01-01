@@ -1,0 +1,8 @@
+name: ardupilot-mcp
+repo: https://github.com/rmeadomavic/ardupilot-mcp
+controls: ArduPilot
+domain: flight
+license: MIT
+summary: "Talks to ArduPilot vehicles over MAVLink. Its author describes it as simulator-first with safety gates."
+checked: 2027-01-01
+evidence: untested
