@@ -1,0 +1,8 @@
+name: Example
+repo: https://github.com/example/server
+controls: Example CAD
+domain: cad
+license: MIT
+summary: Lists the parts in a sample drawing.
+checked: 2026-01-01
+evidence: tool
